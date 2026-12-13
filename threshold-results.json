@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "train_rows": 170884,
+  "validation_rows": 56961,
+  "test_rows": 56962,
+  "test_fraud_rows": 99,
+  "test_average_precision": 0.868183577696057,
+  "test_roc_auc": 0.9706571012341021,
+  "fixed": {
+    "threshold": 0.5,
+    "precision": 0.9529411764705882,
+    "recall": 0.8181818181818182,
+    "f1": 0.8804347826086957,
+    "true_negatives": 56859,
+    "false_positives": 4,
+    "false_negatives": 18,
+    "true_positives": 81
+  },
+  "validation_f1": {
+    "threshold": 0.43709293735773447,
+    "precision": 0.9431818181818182,
+    "recall": 0.8383838383838383,
+    "f1": 0.8877005347593583,
+    "true_negatives": 56858,
+    "false_positives": 5,
+    "false_negatives": 16,
+    "true_positives": 83
+  }
+}
